@@ -36,6 +36,7 @@ const caps: DossierCaps = {
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
   console.log('Sky Courier: dossier.json written to', out);
+  console.log('Sky Courier: game/index.html + screenshots/ handed in; first screenshot is the cover.');
 } catch (err) {
   console.error('Sky Courier: dossier refused:', err instanceof Error ? err.message : err);
   process.exitCode = 1;
